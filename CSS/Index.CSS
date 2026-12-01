@@ -12,7 +12,7 @@ html{
 }
 
 #inicio{
-    background:linear-gradient(rgba(0, 0, 0, .7), rgba(0, 0, 0, .7)), url("../ASSETS/fondo.jpg");
+    background:linear-gradient(rgba(0, 0, 0, .7), rgba(0, 0, 0, .7)), url("../ASSETS/FONDO2.jpg");
     background-size: cover;
     background-position: center center;
     height: 100vh;
@@ -121,5 +121,105 @@ html{
 }
 
 #inicio .contenido header .contenido-header .redes a:hover{
-    color: cadetblue;
+    color: rgb(121, 128, 255);
+}
+
+/* SECCIÓN SOBRE MI */
+#sobreMi{
+    max-width: 1100px;
+    margin: auto;
+    padding: 100px 15px;
+    color: blue;
+    display: flex;
+}
+
+#sobreMi .contenedor-foto{
+    max-width: 400px;
+    margin-right: 80px;
+}
+
+#sobreMi .contenedor-foto img{
+    padding: 20px;
+    width: 100%;
+    border-radius: 20px;
+    background-color: #809cff;
+}
+
+#sobreMi .sobreMi{
+    margin: 0 40px;
+}
+
+#sobreMi .sobreMi .titulo-seccion{
+    font-size: 22px;
+    text-transform: uppercase;
+    color: #2332fc;
+    text-decoration: underline;
+    text-decoration-color: #95b0ff;
+    text-decoration-thickness: 5px;
+}
+
+#sobreMi .sobreMi h2{
+    font-size: 34px;
+    font-weight: bold;
+    margin: 20px 0;
+    letter-spacing: 2px;
+}
+
+#sobreMi .sobreMi h2 span{
+    color: #809cff;
+}
+
+#sobreMi .SobreMi h3{
+    font-size: 18px;
+    font-weight: 500;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+#sobreMi .sobreMi p{
+    font-size: 14px;
+    line-height: 25px;
+    color: rgb(0, 0, 0);
+    margin-bottom: 12px;
+}
+
+#sobreMi .sobreMi a{
+    display: inline-block;
+    text-decoration: none;
+    color: black;
+    border-radius: 30px;
+    padding: 10px 20px;
+    border: 1px solid #000;
+    margin-top: 30px;
+    transition: .5s;
+}
+
+#sobreMi .sobreMi a:hover{
+    background-color: #9db1ff;
+    color: #fff;
+}
+
+/* SECCION SERVICIOS */
+
+#servicios{
+    padding: 100px 15px;
+    text-align: center;
+    background-color: #fff;
+}
+
+#servicios .titulo-seccion{
+    font-size: 22px;
+    text-transform: uppercase;
+    color: #809cff;
+    text-decoration: underline;
+    text-decoration-color: #2332fc;
+    text-decoration-thickness: 5px;
+}
+
+#servicios .fila{
+    display: flex;
+    justify-content: center;
+    max-width: 1100px;
+    margin: 30px auto;
 }
